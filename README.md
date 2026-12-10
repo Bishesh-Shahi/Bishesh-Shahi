@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.bisheshshahi.com.np"><img src="https://img.shields.io/badge/portfolio-bisheshshahi.com.np-f0b429?style=for-the-badge&labelColor=0d1117" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/bishesh-shahi"><img src="https://img.shields.io/badge/linkedin-bishesh--shahi-58a6ff?style=for-the-badge&labelColor=0d1117" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/bisheshshahi"><img src="https://img.shields.io/badge/linkedin-bisheshshahi-58a6ff?style=for-the-badge&labelColor=0d1117" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/status-open_to_roles-3fb950?style=for-the-badge&labelColor=0d1117" alt="Open to roles">
 </p>
 
@@ -97,6 +97,6 @@ models:
 
 > **SLA**: replies within 24h · **Schema changes**: announced, never silent · **Freshness**: this README is rebuilt when I ship something.
 >
-> Hiring for data engineering, building data infra for AI, or want to pair on an Iceberg/DuckDB problem? → [bisheshshahi.com.np](https://www.bisheshshahi.com.np) or [LinkedIn](https://www.linkedin.com/in/bishesh-shahi).
+> Hiring for data engineering, building data infra for AI, or want to pair on an Iceberg/DuckDB problem? → [bisheshshahi.com.np](https://www.bisheshshahi.com.np) or [LinkedIn](https://www.linkedin.com/in/bisheshshahi).
 
 <p align="right"><sub><code>-- end of model · PASS=1 WARN=0 ERROR=0</code></sub></p>
