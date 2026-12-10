@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-label="Career lineage graph from bronze skills to silver experience to gold: Bishesh Shahi">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .nt{fill:#e6edf3;font-size:14px;font-weight:700} .ns{fill:#7d8590;font-size:11.5px}
+.hd{font-size:12px;font-weight:700;letter-spacing:3px}
+.e{fill:none;stroke:#30363d;stroke-width:1.6}
+.f{fill:none;stroke-width:2;stroke-dasharray:4 14;stroke-linecap:round;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-18}}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-origin:745.0px 180px}
+@keyframes pulse{50%{opacity:.35}}
+</style>
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect x="1" y="1" width="878" height="358" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="40" y="36" class="hd" fill="#cd7f32">BRONZE · raw</text>
+<text x="300" y="36" class="hd" fill="#c0c8d2">SILVER · cleaned</text>
+<text x="640" y="36" class="hd" fill="#f0b429">GOLD · served</text>
+<path d="M220 85 C280 85,240 105,300 105" class="e"/><path d="M220 85 C280 85,240 105,300 105" class="f" stroke="#cd7f32" style="animation-delay:-0.00s"/>
+<path d="M220 85 C280 85,240 190,300 190" class="e"/><path d="M220 85 C280 85,240 190,300 190" class="f" stroke="#cd7f32" style="animation-delay:-0.15s"/>
+<path d="M220 155 C280 155,240 105,300 105" class="e"/><path d="M220 155 C280 155,240 105,300 105" class="f" stroke="#cd7f32" style="animation-delay:-0.30s"/>
+<path d="M220 155 C280 155,240 190,300 190" class="e"/><path d="M220 155 C280 155,240 190,300 190" class="f" stroke="#cd7f32" style="animation-delay:-0.45s"/>
+<path d="M220 225 C280 225,240 105,300 105" class="e"/><path d="M220 225 C280 225,240 105,300 105" class="f" stroke="#cd7f32" style="animation-delay:-0.60s"/>
+<path d="M220 295 C280 295,240 190,300 190" class="e"/><path d="M220 295 C280 295,240 190,300 190" class="f" stroke="#cd7f32" style="animation-delay:-0.75s"/>
+<path d="M220 85 C280 85,240 275,300 275" class="e"/><path d="M220 85 C280 85,240 275,300 275" class="f" stroke="#cd7f32" style="animation-delay:-0.90s"/>
+<path d="M220 295 C280 295,240 275,300 275" class="e"/><path d="M220 295 C280 295,240 275,300 275" class="f" stroke="#cd7f32" style="animation-delay:-1.05s"/>
+<path d="M580 105 C620 105,600 180.0,640 180.0" class="e"/><path d="M580 105 C620 105,600 180.0,640 180.0" class="f" stroke="#f0b429" style="animation-delay:-1.20s"/>
+<path d="M580 190 C620 190,600 180.0,640 180.0" class="e"/><path d="M580 190 C620 190,600 180.0,640 180.0" class="f" stroke="#f0b429" style="animation-delay:-1.35s"/>
+<path d="M580 275 C620 275,600 180.0,640 180.0" class="e"/><path d="M580 275 C620 275,600 180.0,640 180.0" class="f" stroke="#f0b429" style="animation-delay:-1.50s"/>
+<g class=""><rect x="40" y="60" width="180" height="50" rx="9" fill="#161b22" stroke="#cd7f32" stroke-width="1.5"/><rect x="40" y="60" width="5" height="50" rx="2" fill="#cd7f32"/><text x="56" y="82" class="nt">python</text><text x="56" y="100" class="ns">sql · pandas</text></g>
+<g class=""><rect x="40" y="130" width="180" height="50" rx="9" fill="#161b22" stroke="#cd7f32" stroke-width="1.5"/><rect x="40" y="130" width="5" height="50" rx="2" fill="#cd7f32"/><text x="56" y="152" class="nt">spark</text><text x="56" y="170" class="ns">pyspark · streaming</text></g>
+<g class=""><rect x="40" y="200" width="180" height="50" rx="9" fill="#161b22" stroke="#cd7f32" stroke-width="1.5"/><rect x="40" y="200" width="5" height="50" rx="2" fill="#cd7f32"/><text x="56" y="222" class="nt">kafka</text><text x="56" y="240" class="ns">events · cdc</text></g>
+<g class=""><rect x="40" y="270" width="180" height="50" rx="9" fill="#161b22" stroke="#cd7f32" stroke-width="1.5"/><rect x="40" y="270" width="5" height="50" rx="2" fill="#cd7f32"/><text x="56" y="292" class="nt">cloud</text><text x="56" y="310" class="ns">aws · gcp · databricks</text></g>
+<g class=""><rect x="300" y="80" width="280" height="50" rx="9" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><rect x="300" y="80" width="5" height="50" rx="2" fill="#8b949e"/><text x="316" y="102" class="nt">insurance_co</text><text x="316" y="120" class="ns">30+ ETL jobs → Spark, ~40% faster</text></g>
+<g class=""><rect x="300" y="165" width="280" height="50" rx="9" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><rect x="300" y="165" width="5" height="50" rx="2" fill="#8b949e"/><text x="316" y="187" class="nt">healthcare_co</text><text x="316" y="205" class="ns">Delta Live Tables · PHI-safe RAG</text></g>
+<g class=""><rect x="300" y="250" width="280" height="50" rx="9" fill="#161b22" stroke="#8b949e" stroke-width="1.5"/><rect x="300" y="250" width="5" height="50" rx="2" fill="#8b949e"/><text x="316" y="272" class="nt">open_source</text><text x="316" y="290" class="ns">Airflow · dbt · LlamaIndex PRs</text></g>
+<rect x="640" y="140" width="210" height="80" rx="12" fill="#f0b429" filter="url(#glow)" class="pulse" opacity=".55"/>
+<rect x="640" y="140" width="210" height="80" rx="12" fill="#1c1708" stroke="#f0b429" stroke-width="2"/>
+<text x="745.0" y="172" text-anchor="middle" class="nt" style="font-size:17px" fill="#f0b429"><tspan fill="#f0b429">bishesh_shahi</tspan></text>
+<text x="745.0" y="194" text-anchor="middle" class="ns">data engineer</text>
+<text x="648" y="254" class="ns"><tspan fill="#3fb950">✓</tspan> tests passing</text>
+<text x="648" y="274" class="ns"><tspan fill="#3fb950">✓</tspan> docs current</text>
+<text x="648" y="294" class="ns"><tspan fill="#3fb950">✓</tspan> freshness &lt; 24h</text>
+<text x="648" y="314" class="ns"><tspan fill="#3fb950">✓</tspan> open to new roles</text>
+<text x="648" y="120" class="ns">fort worth, tx · remote ok</text>
+</svg>
