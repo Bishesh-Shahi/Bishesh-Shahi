@@ -19,7 +19,7 @@ WHERE  github = 'Bishesh-Shahi';
 |:--|:--|:--|:--|:--|
 | Bishesh Shahi | Data Engineer | a healthcare data platform | Fort Worth, TX · remote | lakehouses, streaming pipelines, governed data for AI |
 
-<sub>`1 row returned · 0.042s · cache: miss`</sub>
+<sub>`1 row returned · refreshed Dec 10, 13:34 CT · auto-rebuilds every 6h`</sub>
 
 <br>
 
@@ -31,13 +31,21 @@ Every model upstream of me, materialized:
 
 <br>
 
+## `monitor.volume`
+
+Data observability on my own output: weekly contributions with a μ ± 2σ band, and spikes flagged as anomalies.
+
+<img src="assets/monitor.svg" alt="Volume monitor: weekly GitHub contributions over the last 52 weeks, with anomaly detection" width="100%">
+
+<br>
+
 ## `gold.featured_projects`
 
-| model | what it does | built with |
-|:--|:--|:--|
-| [**governed-lakehouse-mcp**](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | An MCP server that lets AI agents query a lakehouse *safely*: role-based row & column policy, PHI masking, cost caps, and a hash-chained audit log. | `python` `iceberg` `duckdb` `mcp` |
-| [**temporal-knowledge-system**](https://github.com/Bishesh-Shahi/temporal-knowledge-system) | Answers questions over versioned website snapshots: "what is true now" vs. "what was true then", deterministically. | `python` |
-| [**bisheshshahi.com.np**](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | My portfolio + data engineering blog. | `astro` `typescript` |
+| model | what it does | built with | stars · last push |
+|:--|:--|:--|:--|
+| [**governed-lakehouse-mcp**](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | An MCP server that lets AI agents query a lakehouse *safely*: role-based row & column policy, PHI masking, cost caps, and a hash-chained audit log. | `python` `iceberg` `duckdb` `mcp` | ★&nbsp;1&nbsp;·&nbsp;4d&nbsp;ago |
+| [**temporal-knowledge-system**](https://github.com/Bishesh-Shahi/temporal-knowledge-system) | Answers questions over versioned website snapshots: "what is true now" vs. "what was true then", deterministically. | `python` | ★&nbsp;1&nbsp;·&nbsp;18d&nbsp;ago |
+| [**bisheshshahi.com.np**](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | My portfolio + data engineering blog. | `astro` `typescript` | ★&nbsp;1&nbsp;·&nbsp;1h&nbsp;ago |
 
 <details>
 <summary><b><code>silver.work_history</code></b>: production pipelines I've shipped (click to expand)</summary>
@@ -58,13 +66,34 @@ Every model upstream of me, materialized:
 
 I read the source of the tools I use, and send fixes back.
 
-| project | pull request |
-|:--|:--|
-| <img src="https://github.com/dbt-labs.png" width="16"> **dbt** | [Fix `dbt deps` when git is configured with `column.ui = always`](https://github.com/dbt-labs/dbt/pull/17483) |
-| <img src="https://github.com/dbt-labs.png" width="16"> **dbt** | [Don't re-run a `dbt_*.py` script during plugin discovery](https://github.com/dbt-labs/dbt/pull/17484) |
-| <img src="https://github.com/run-llama.png" width="16"> **LlamaIndex** | [Parameterize SQL++ metadata filters in `CouchbaseQueryVectorStore`](https://github.com/run-llama/llama_index/pull/24825) |
-| <img src="https://github.com/apache.png" width="16"> **Apache Airflow** | [Release row lock before asset event emission under high concurrency](https://github.com/apache/airflow/pull/66932) |
-| <img src="https://github.com/apache.png" width="16"> **Apache Airflow** | [Add `airflowctl tasks clear` command](https://github.com/apache/airflow/pull/66926) |
+| status | project | pull request |
+|:--|:--|:--|
+| 🟢&nbsp;in&nbsp;review | <img src="https://github.com/dbt-labs.png" width="16"> **dbt** | [Don't re-run a dbt_*.py script during plugin discovery](https://github.com/dbt-labs/dbt/pull/17484) |
+| 🟢&nbsp;in&nbsp;review | <img src="https://github.com/dbt-labs.png" width="16"> **dbt** | [Fix dbt deps when git is configured with column.ui = always](https://github.com/dbt-labs/dbt/pull/17483) |
+| 🟢&nbsp;in&nbsp;review | <img src="https://github.com/run-llama.png" width="16"> **llama_index** | [fix(couchbase): parameterize SQL++ metadata filters in CouchbaseQueryVectorStore.query()](https://github.com/run-llama/llama_index/pull/24825) |
+| ⚪&nbsp;closed | <img src="https://github.com/apache.png" width="16"> **airflow** | [Fix API server OOMKill: release row lock before asset event emission under high concurr…](https://github.com/apache/airflow/pull/66932) |
+| ⚪&nbsp;closed | <img src="https://github.com/apache.png" width="16"> **airflow** | [Add airflowctl tasks clear command](https://github.com/apache/airflow/pull/66926) |
+
+<br>
+
+## `github.events`
+
+```sql
+SELECT ts, event, repo, detail
+FROM   github.events
+WHERE  actor = 'Bishesh-Shahi'
+ORDER  BY ts DESC
+LIMIT  6;
+```
+
+| ts | event | repo | detail |
+|:--|:--|:--|:--|
+| Dec&nbsp;10&nbsp;12:27 | `push` | [bisheshshahi.com.np](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | → `main` |
+| Dec&nbsp;10&nbsp;12:08 | `pr.opened` | [dbt-labs/dbt](https://github.com/dbt-labs/dbt) | #17484 Don't re-run a dbt_*.py script during plugin discovery |
+| Dec&nbsp;10&nbsp;12:08 | `pr.opened` | [dbt-labs/dbt](https://github.com/dbt-labs/dbt) | #17483 Fix dbt deps when git is configured with column.ui = always |
+| Dec&nbsp;10&nbsp;8:46 | `fork` | [duckdb/duckdb](https://github.com/duckdb/duckdb) | forked to contribute |
+| Dec&nbsp;10&nbsp;7:55 | `pr.opened` | [run-llama/llama_index](https://github.com/run-llama/llama_index) | #24825 fix(couchbase): parameterize SQL++ metadata filters in Couchbas |
+| Dec&nbsp;10&nbsp;2:32 | `push` | [dbt](https://github.com/Bishesh-Shahi/dbt) | → `fix/8562-plugin-discovery-reimports-main` |
 
 <br>
 
@@ -95,8 +124,8 @@ models:
 
 ## `data_contract.md`
 
-> **SLA**: replies within 24h · **Schema changes**: announced, never silent · **Freshness**: this README is rebuilt when I ship something.
+> **SLA**: replies within 24h · **Schema changes**: announced, never silent · **Freshness**: this README rebuilds itself every 6h from live GitHub data.
 >
 > Hiring for data engineering, building data infra for AI, or want to pair on an Iceberg/DuckDB problem? → [bisheshshahi.com.np](https://www.bisheshshahi.com.np) or [LinkedIn](https://www.linkedin.com/in/bisheshshahi).
 
-<p align="right"><sub><code>-- end of model · PASS=1 WARN=0 ERROR=0</code></sub></p>
+<p align="right"><sub><code>-- end of model · PASS=6 WARN=0 ERROR=0 · built by GitHub Actions at Dec 10, 13:34 CT</code></sub></p>
