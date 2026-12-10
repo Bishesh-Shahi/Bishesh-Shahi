@@ -1,0 +1,45 @@
+name: dbt build (refresh profile)
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"     # every 6 hours
+  workflow_dispatch:            # "Run workflow" button
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/**"
+      - ".github/profile/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild README and SVGs from live GitHub data
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REDACT_TERMS: ${{ secrets.REDACT_TERMS }}
+        run: python .github/scripts/build_profile.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/
+          git diff --cached --quiet && echo "no changes" && exit 0
+          git commit -m "dbt build: refresh profile"
+          git push
