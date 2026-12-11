@@ -19,7 +19,7 @@ WHERE  github = 'Bishesh-Shahi';
 |:--|:--|:--|:--|:--|
 | Bishesh Shahi | Data Engineer | a healthcare data platform | Fort Worth, TX · remote | lakehouses, streaming pipelines, governed data for AI |
 
-<sub>`1 row returned · refreshed Dec 10, 13:34 CT · auto-rebuilds every 6h`</sub>
+<sub>`1 row returned · refreshed Dec 11, 9:13 CT · auto-rebuilds every 6h`</sub>
 
 <br>
 
@@ -43,9 +43,9 @@ Data observability on my own output: weekly contributions with a μ ± 2σ band,
 
 | model | what it does | built with | stars · last push |
 |:--|:--|:--|:--|
-| [**governed-lakehouse-mcp**](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | An MCP server that lets AI agents query a lakehouse *safely*: role-based row & column policy, PHI masking, cost caps, and a hash-chained audit log. | `python` `iceberg` `duckdb` `mcp` | ★&nbsp;1&nbsp;·&nbsp;4d&nbsp;ago |
-| [**temporal-knowledge-system**](https://github.com/Bishesh-Shahi/temporal-knowledge-system) | Answers questions over versioned website snapshots: "what is true now" vs. "what was true then", deterministically. | `python` | ★&nbsp;1&nbsp;·&nbsp;18d&nbsp;ago |
-| [**bisheshshahi.com.np**](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | My portfolio + data engineering blog. | `astro` `typescript` | ★&nbsp;1&nbsp;·&nbsp;1h&nbsp;ago |
+| [**governed-lakehouse-mcp**](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | An MCP server that lets AI agents query a lakehouse *safely*: role-based row & column policy, PHI masking, cost caps, and a hash-chained audit log. | `python` `iceberg` `duckdb` `mcp` | ★&nbsp;1&nbsp;·&nbsp;19h&nbsp;ago |
+| [**temporal-knowledge-system**](https://github.com/Bishesh-Shahi/temporal-knowledge-system) | Answers questions over versioned website snapshots: "what is true now" vs. "what was true then", deterministically. | `python` | ★&nbsp;1&nbsp;·&nbsp;19d&nbsp;ago |
+| [**bisheshshahi.com.np**](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | My portfolio + data engineering blog. | `astro` `typescript` | ★&nbsp;1&nbsp;·&nbsp;19h&nbsp;ago |
 
 <details>
 <summary><b><code>silver.work_history</code></b>: production pipelines I've shipped (click to expand)</summary>
@@ -88,12 +88,12 @@ LIMIT  6;
 
 | ts | event | repo | detail |
 |:--|:--|:--|:--|
+| Dec&nbsp;10&nbsp;14:07 | `push` | [bisheshshahi.com.np](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | → `redact-employers` |
+| Dec&nbsp;10&nbsp;14:08 | `pr.opened` | [bisheshshahi.com.np](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | #1 |
+| Dec&nbsp;10&nbsp;13:59 | `release` | [governed-lakehouse-mcp](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | v0.1.0 |
+| Dec&nbsp;10&nbsp;13:58 | `pr.merged` | [governed-lakehouse-mcp](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | #1 |
+| Dec&nbsp;10&nbsp;13:56 | `pr.opened` | [governed-lakehouse-mcp](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | #1 |
 | Dec&nbsp;10&nbsp;12:27 | `push` | [bisheshshahi.com.np](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | → `main` |
-| Dec&nbsp;10&nbsp;12:08 | `pr.opened` | [dbt-labs/dbt](https://github.com/dbt-labs/dbt) | #17484 Don't re-run a dbt_*.py script during plugin discovery |
-| Dec&nbsp;10&nbsp;12:08 | `pr.opened` | [dbt-labs/dbt](https://github.com/dbt-labs/dbt) | #17483 Fix dbt deps when git is configured with column.ui = always |
-| Dec&nbsp;10&nbsp;8:46 | `fork` | [duckdb/duckdb](https://github.com/duckdb/duckdb) | forked to contribute |
-| Dec&nbsp;10&nbsp;7:55 | `pr.opened` | [run-llama/llama_index](https://github.com/run-llama/llama_index) | #24825 fix(couchbase): parameterize SQL++ metadata filters in Couchbas |
-| Dec&nbsp;10&nbsp;2:32 | `push` | [dbt](https://github.com/Bishesh-Shahi/dbt) | → `fix/8562-plugin-discovery-reimports-main` |
 
 <br>
 
@@ -128,4 +128,4 @@ models:
 >
 > Hiring for data engineering, building data infra for AI, or want to pair on an Iceberg/DuckDB problem? → [bisheshshahi.com.np](https://www.bisheshshahi.com.np) or [LinkedIn](https://www.linkedin.com/in/bisheshshahi).
 
-<p align="right"><sub><code>-- end of model · PASS=6 WARN=0 ERROR=0 · built by GitHub Actions at Dec 10, 13:34 CT</code></sub></p>
+<p align="right"><sub><code>-- end of model · PASS=6 WARN=0 ERROR=0 · built by GitHub Actions at Dec 11, 9:13 CT</code></sub></p>
