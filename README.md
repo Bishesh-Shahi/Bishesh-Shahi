@@ -19,7 +19,7 @@ WHERE  github = 'Bishesh-Shahi';
 |:--|:--|:--|:--|:--|
 | Bishesh Shahi | Data Engineer | a healthcare data platform | Fort Worth, TX · remote | lakehouses, streaming pipelines, governed data for AI |
 
-<sub>`1 row returned · refreshed Dec 11, 9:13 CT · auto-rebuilds every 6h`</sub>
+<sub>`1 row returned · refreshed Dec 12, 3:39 CT · auto-rebuilds every 6h`</sub>
 
 <br>
 
@@ -43,9 +43,9 @@ Data observability on my own output: weekly contributions with a μ ± 2σ band,
 
 | model | what it does | built with | stars · last push |
 |:--|:--|:--|:--|
-| [**governed-lakehouse-mcp**](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | An MCP server that lets AI agents query a lakehouse *safely*: role-based row & column policy, PHI masking, cost caps, and a hash-chained audit log. | `python` `iceberg` `duckdb` `mcp` | ★&nbsp;1&nbsp;·&nbsp;19h&nbsp;ago |
-| [**temporal-knowledge-system**](https://github.com/Bishesh-Shahi/temporal-knowledge-system) | Answers questions over versioned website snapshots: "what is true now" vs. "what was true then", deterministically. | `python` | ★&nbsp;1&nbsp;·&nbsp;19d&nbsp;ago |
-| [**bisheshshahi.com.np**](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | My portfolio + data engineering blog. | `astro` `typescript` | ★&nbsp;1&nbsp;·&nbsp;19h&nbsp;ago |
+| [**governed-lakehouse-mcp**](https://github.com/Bishesh-Shahi/governed-lakehouse-mcp) | An MCP server that lets AI agents query a lakehouse *safely*: role-based row & column policy, PHI masking, cost caps, and a hash-chained audit log. | `python` `iceberg` `duckdb` `mcp` | ★&nbsp;1&nbsp;·&nbsp;1d&nbsp;ago |
+| [**temporal-knowledge-system**](https://github.com/Bishesh-Shahi/temporal-knowledge-system) | Answers questions over versioned website snapshots: "what is true now" vs. "what was true then", deterministically. | `python` | ★&nbsp;1&nbsp;·&nbsp;20d&nbsp;ago |
+| [**bisheshshahi.com.np**](https://github.com/Bishesh-Shahi/bisheshshahi.com.np) | My portfolio + data engineering blog. | `astro` `typescript` | ★&nbsp;1&nbsp;·&nbsp;1d&nbsp;ago |
 
 <details>
 <summary><b><code>silver.work_history</code></b>: production pipelines I've shipped (click to expand)</summary>
@@ -128,4 +128,4 @@ models:
 >
 > Hiring for data engineering, building data infra for AI, or want to pair on an Iceberg/DuckDB problem? → [bisheshshahi.com.np](https://www.bisheshshahi.com.np) or [LinkedIn](https://www.linkedin.com/in/bisheshshahi).
 
-<p align="right"><sub><code>-- end of model · PASS=6 WARN=0 ERROR=0 · built by GitHub Actions at Dec 11, 9:13 CT</code></sub></p>
+<p align="right"><sub><code>-- end of model · PASS=6 WARN=0 ERROR=0 · built by GitHub Actions at Dec 12, 3:39 CT</code></sub></p>
