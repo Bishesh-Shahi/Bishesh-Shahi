@@ -19,7 +19,7 @@ WHERE  github = 'Bishesh-Shahi';
 |:--|:--|:--|:--|:--|
 | Bishesh Shahi | Data Engineer | a healthcare data platform | Fort Worth, TX · remote | lakehouses, streaming pipelines, governed data for AI |
 
-<sub>`1 row returned · refreshed Dec 19, 6:15 CT · auto-rebuilds every 6h`</sub>
+<sub>`1 row returned · refreshed Dec 19, 11:12 CT · auto-rebuilds every 6h`</sub>
 
 <br>
 
@@ -128,4 +128,4 @@ models:
 >
 > Hiring for data engineering, building data infra for AI, or want to pair on an Iceberg/DuckDB problem? → [bisheshshahi.com.np](https://www.bisheshshahi.com.np) or [LinkedIn](https://www.linkedin.com/in/bisheshshahi).
 
-<p align="right"><sub><code>-- end of model · PASS=5 WARN=1 ERROR=0 · built by GitHub Actions at Dec 19, 6:15 CT</code></sub></p>
+<p align="right"><sub><code>-- end of model · PASS=5 WARN=1 ERROR=0 · built by GitHub Actions at Dec 19, 11:12 CT</code></sub></p>
